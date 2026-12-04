@@ -1378,9 +1378,19 @@
           },
           "name": {
             "type": "string",
-            "nullable": true
+            "description": "Full-text search on the postal address city and the municipality name (max 50 characters).\nObsolete. Use string? SearchParameters.FreeText instead.",
+            "deprecated": true
+          },
+          "freeText": {
+            "type": "string",
+            "description": "Free-text search (max 50 characters). The value is matched against the communication party\nname, display name, city of the postal address and the municipality name of the organization."
+          },
+          "includeDeactivated": {
+            "type": "boolean",
+            "description": "If true, deactivated communication parties are included in the search result.\nDefaults to false, meaning deactivated communication parties are excluded from the search result."
           }
         },
+        "description": "Search criteria for communication parties.",
         "additionalProperties": false
       },
       "SearchResponse": {
