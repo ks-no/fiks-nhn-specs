@@ -1376,11 +1376,12 @@
           "serviceSearchParameters": {
             "$ref": "#/components/schemas/ServiceSearchParameters"
           },
-          "name": {
+          "freeText": {
             "type": "string",
-            "nullable": true
+            "description": "Free-text search (max 50 characters). The value is matched against the communication party\nname, display name, city of the postal address and the municipality name of the organization."
           }
         },
+        "description": "Search criteria for communication parties.",
         "additionalProperties": false
       },
       "SearchResponse": {
